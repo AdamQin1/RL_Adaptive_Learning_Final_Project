@@ -1,0 +1,33 @@
+===========================================
+DQN Agent Core Files for Reproduction
+===========================================
+
+This package contains the minimum required files to reproduce the DQN training.
+
+INCLUDED FILES:
+---------------
+
+1. Main Code:
+   - dqn_with_new_dkt.ipynb          # Main training and evaluation notebook
+   - README.md                        # Project documentation
+
+2. DKT Model Code:
+   - dkt/dkt/model.py                 # DKT model definition
+   - dkt/dkt/data_utils.py            # Data processing utilities
+   - dkt/dkt/dataset.py               # Dataset class
+
+3. Pre-trained Model & Mappings:
+   - artifacts/artifacts/dkt_model.pth              # Pre-trained DKT student model
+   - artifacts/artifacts/question_id_map.json      # Question ID mapping
+   - artifacts/artifacts/concept_id_map.json        # Concept ID mapping
+
+4. Test Data:
+   - data/data/test.csv               # Test data (used to create student pool)
+
+
+QUICK START:
+-----------
+1. Extract the zip file
+2. Install dependencies: pip install torch numpy pandas matplotlib jupyter
+3. Open dqn_with_new_dkt.ipynb and run all cells
+4. See README.md for detailed instructions
